@@ -37,9 +37,5 @@ $\color{#265f43}{\textsf{DNI : homophobic ; negative ;  racist ; nazist ; a bull
 
 
 
-  <div align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=i-am-so-bad&color=1d4933&label=⁜"/>
-
-
 
 ㅤ
