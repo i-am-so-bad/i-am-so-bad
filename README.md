@@ -30,7 +30,7 @@ $\color{#265f43}{\textsf{DNI : homophobic ; negative ;  racist ; nazist ; a bull
 [*tg info*](https://t.me/painparadise/)　　🍃　　[*tiktok*](https://www.tiktok.com/@boringshu/)　　🍃　　[*tg dm*](https://t.me/boringshu/)
 
 
-
+![](https://komarev.com/ghpvc/?username=i-am-so-bad&color=173521&label=haters)
 
 
 
