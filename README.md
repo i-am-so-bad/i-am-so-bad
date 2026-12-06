@@ -1,39 +1,47 @@
 
+<p align="center">
+  <img src="https://64.media.tumblr.com/45c8ba451fc0871cc7945eaad76043e5/69a5eeec0cf4c8ac-d7/s1280x1920/ff7fda82a3359dd14adaf9248ec73b50aaac500f.pnj">
 
   
 <p align="center">
-  <img src="https://64.media.tumblr.com/5d403951ae68f8a3b09c7485ba5ae6af/185e017d4818800f-48/s500x750/6a065d7470d0707d561414dcb394f1c43eda3b7f.gifv">
+  <img src="https://64.media.tumblr.com/46b151d20bb3045e8e8937742f865742/87244fb7674df194-38/s400x600/41832812ef87888bc5f275e6112a0f77ed2c8e90.pnj">
   
 
 
 
 <p align="center">
-  <img src="https://github.com/i-am-so-bad/i-am-so-bad/blob/d4164b295744ae219cb0413cc15fc7d3089bbb5a/rounded-in-photoretrica%20(4).png" width="600" height="600" >
+  <img src="https://github.com/i-am-so-bad/i-am-so-bad/blob/ac2114dad0e4a74b389793b87fff68420e8103bb/HY2q58UacAAsnmi.jfif" width="600" height="600" >
 
 
 
 
 
 <p align="center">
-  <img src="https://wilardo.crd.co/assets/images/gallery05/4e83b748.gif?v=31132c10">
+  <img src="https://64.media.tumblr.com/3be6068c5aa584080f9747b17315a7d6/3ff93314ac768d70-68/s540x810/0cecc967b77ea247b41962a5e4afcd6b7a072255.pnj">
   
 
 <div align="center">
 
   
-$\color{#265f43}{\textsf{DNI : homophobic ; negative ;  racist ; nazist ; a bully ; under 12 ; bkdk haters   }}$   
+$\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮ɪν૯ ;  ʀɑςɪઽ੮ ; ⲛɑⲍɪઽ੮ ; ɑ ᑲυʟʟⲩ ; υⲛᑯ૯ʀ 12 ;    }}$   
 ㅤ
 ㅤ
-
+ㅤ
  <div align="center">
    
-[*tg info*](https://t.me/painparadise/)　　🍃　　[*tiktok*](https://www.tiktok.com/@boringshu/)　　🍃　　[*tg dm*](https://t.me/boringshu/)
+[੮ɢ ɪⲛ⨍ⲟ](https://t.me/painparadise/)　　࿐　　[੮ɪκ੮ⲟκ](https://www.tiktok.com/@boringshu/)　　࿐　　[੮ɢ ᑯⲙ](https://t.me/myinfinitypain/)
+
+ㅤ
+ㅤ
+
+![](https://komarev.com/ghpvc/?username=i-am-so-bad&color=6c88a3&label=haters)
 
 
-![](https://komarev.com/ghpvc/?username=i-am-so-bad&color=173521&label=haters)
+ㅤ
 
 
-
+<p align="center">
+  <img src="https://64.media.tumblr.com/1653e8eba990f505cd4599fbd4cc6bf8/69a5eeec0cf4c8ac-fb/s1280x1920/b616e7eeade8d7e160861ee9ffaaa431350e5e32.pnj" >
 
 
 
