@@ -32,7 +32,7 @@ $\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮�
 ㅤ
 ㅤ
 
-![](https://komarev.com/ghpvc/?username=i-am-so-bad&color=6c88a3&label=haters)
+![](https://komarev.com/ghpvc/?username=i-am-so-bad&color=6c88a3&label=cuties)
 
 
 ㅤ
