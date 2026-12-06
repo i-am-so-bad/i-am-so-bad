@@ -8,7 +8,6 @@
   
 
 
-
 <p align="center">
   <img src="https://github.com/i-am-so-bad/i-am-so-bad/blob/ac2114dad0e4a74b389793b87fff68420e8103bb/HY2q58UacAAsnmi.jfif" width="600" height="600" >
 
@@ -23,7 +22,7 @@
 <div align="center">
 
   
-$\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮ɪν૯ ;  ʀɑςɪઽ੮ ; ⲛɑⲍɪઽ੮ ; ɑ ᑲυʟʟⲩ ; υⲛᑯ૯ʀ 12 ;    }}$   
+$\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮ɪν૯ ;  ʀɑςɪઽ੮ ; ⲛɑⲍɪઽ੮ ; ɑ ᑲυʟʟⲩ ; υⲛᑯ૯ʀ 12     }}$   
 ㅤ
 ㅤ
 ㅤ
