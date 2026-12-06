@@ -1,6 +1,5 @@
 
-<p align="center">
-  <img src="https://64.media.tumblr.com/45c8ba451fc0871cc7945eaad76043e5/69a5eeec0cf4c8ac-d7/s1280x1920/ff7fda82a3359dd14adaf9248ec73b50aaac500f.pnj">
+
 
   
 <p align="center">
@@ -39,8 +38,7 @@ $\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮�
 ㅤ
 
 
-<p align="center">
-  <img src="https://64.media.tumblr.com/1653e8eba990f505cd4599fbd4cc6bf8/69a5eeec0cf4c8ac-fb/s1280x1920/b616e7eeade8d7e160861ee9ffaaa431350e5e32.pnj" >
+
 
 
 
