@@ -29,6 +29,7 @@ $\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮�
    
 [੮ɢ ɪⲛ⨍ⲟ](https://t.me/painparadise/)　　࿐　　[੮ɪκ੮ⲟκ](https://www.tiktok.com/@boringshu/)　　࿐　　[੮ɢ ᑯⲙ](https://t.me/myinfinitypain/)
 
+
 ㅤ
 ㅤ
 
@@ -36,6 +37,8 @@ $\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮�
 
 
 ㅤ
+<p align="center">
+  <img src="https://github.com/i-am-so-bad/i-am-so-bad/blob/118b58a7767f917bbfbe447f58977a43721a9531/dsada.jpg" width="300" height="300">
 
 
 
