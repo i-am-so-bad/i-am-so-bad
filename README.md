@@ -29,6 +29,8 @@ $\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮�
    
 [੮ɢ ɪⲛ⨍ⲟ](https://t.me/painparadise/)　　࿐　　[੮ɪκ੮ⲟκ](https://www.tiktok.com/@boringshu/)　　࿐　　[੮ɢ ᑯⲙ](https://t.me/myinfinitypain/)
 
+ㅤ
+
 <div align="center" > 
   
   $\color{#cddce4}{\textsf{ⲙⲩ ⨍ɑⲛᑯⲟⲙઽ ɪ'ⲙ ɪⲛ / ɪⲛ੮ⲟ ʀⲛ }}$
