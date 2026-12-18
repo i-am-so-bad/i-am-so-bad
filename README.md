@@ -22,9 +22,17 @@
 
   
 $\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮ɪν૯ ;  ʀɑςɪઽ੮ ; ⲛɑⲍɪઽ੮ ; ɑ ᑲυʟʟⲩ ; υⲛᑯ૯ʀ 12     }}$   
-ㅤ
-ㅤ
-ㅤ
+
+
+
+
+  
+  <div align="center"><code style="color : red">ɑʟਘɑⲩઽ ⲟƿ૯ⲛ ੮ⲟ ⲛ૯ਘ ⨍ʀɪ૯ⲛᑯઽ!! ᑲυ੮ ੮ⲟ κ૯૯ƿ ੮ⲏ૯ ςⲟⲛνⲟ ɢⲟɪⲛɢ ɪ ʟⲟਘκ૯ⲩ ⲛ૯૯ᑯ ⲩⲟυ ੮ⲟ ⲙɑκ૯ ੮ⲏ૯ ⨍ɪʀઽ੮ ⲙⲟν૯.. ɪ'ⲙ ᴊυઽ੮ ɑ ᑲɪ੮ ઽⲏⲩ, ᑲɑᑯ ɑ੮ ੮ʀυઽ੮ɪⲛɢ, ɑⲛᑯ ɪ੮'ઽ ⲏɑʀᑯ ⨍ⲟʀ ⲙ૯ ਘɪ੮ⲏⲟυ੮ ⲩⲟυʀ ɪⲛɪ੮ɪɑ੮ɪν૯..... </code><br>
+
+<div align="center">ㅤ
+
+  
+
  <div align="center">
    
 [੮ɢ ɪⲛ⨍ⲟ](https://t.me/painparadise/)　　࿐　　[੮ɪκ੮ⲟκ](https://www.tiktok.com/@boringshu/)　　࿐　　[੮ɢ ᑯⲙ](https://t.me/myinfinitypain/)
@@ -33,7 +41,7 @@ $\color{#647e90}{\textsf{ᑯⲛɪ : ⲏⲟⲙⲟƿⲏⲟᑲɪς ; ⲛ૯ɢɑ੮�
 
 <div align="center" > 
   
-  $\color{#cddce4}{\textsf{ⲙⲩ ⨍ɑⲛᑯⲟⲙઽ ɪ'ⲙ ɪⲛ / ɪⲛ੮ⲟ ʀⲛ }}$
+  $\color{#7792ac}{\textsf{ⲙⲩ ⨍ɑⲛᑯⲟⲙઽ ɪ'ⲙ ɪⲛ / ɪⲛ੮ⲟ ʀⲛ }}$
   
 
 <details>
